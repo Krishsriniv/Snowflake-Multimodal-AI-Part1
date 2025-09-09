@@ -1,0 +1,11 @@
+PATIENT_ID,FILE_NAME,DOCTOR,AGE,GENDER,SMOKING_STATUS,PRE_EXISTING_CONDITION,OXYGEN_SATURATION,TEMPERATURE,COUGH_SEVERITY,DIAGNOSIS
+P65456,x-ray1.JPG,Dr. Natalie Bennett,84,Female,Non-smoker,None,88,37.6,Severe,Pneumonia
+P86321,x-ray2.JPG,Dr. Natalie Bennett,22,Female,Former Smoker,Asthma,95,37.2,None,Normal
+P67834,x-ray3.JPG,Dr. Priya Deshmukh,73,Male,Non-smoker,None,87,38.9,Severe,Pneumonia
+P24567,x-ray4.JPG,Dr. Leo Hartman,14,Male,Former Smoker,Diabetes,98,36.8,None,Normal
+P74345,x-ray5.JPG,Dr. Sofia Alvarez,19,Female,Former Smoker,Diabetes,89,39.4,Severe,Pneumonia
+P34568,x-ray6.JPG,Dr. Marcus Ellison,51,Male,Non-smoker,None,87,38.5,Severe,Pneumonia
+P87654,x-ray7.JPG,Dr. Marcus Ellison,78,Female,Former Smoker,Diabetes,98,37.1,None,Normal
+P89765,x-ray8.JPG,Dr. Priya Deshmukh,60,Male,Non-smoker,Diabetes,95,37.2,None,Normal
+P86478,x-ray9.JPG,Dr. Leo Hartman,61,Male,Non-smoker,Hypertension,86,38.1,Severe,Pneumonia
+P98742,x-ray10.JPG,Dr. Sofia Alvarez,43,Female,Non-smoker,Hypertension,97,36.2,Mild,Normal
